@@ -39,3 +39,11 @@
 7.0 [Angular/Express] User is marked as logged in or they are asked to login.
 
 ***
+
+8.0 [Angular/Express] On send button clicked:
+
+   > 8.0.a. [Angular] Post SenderUID, SenderPKey, Title, Msg
+
+   > 8.0.b. [Express] `rsa.encrypt({key: SenderPKey}, new Buffer(Msg)) = SenderEMsg`
+
+***
