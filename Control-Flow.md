@@ -1,0 +1,1 @@
+1. [Angular] Collect email & password from the user.
