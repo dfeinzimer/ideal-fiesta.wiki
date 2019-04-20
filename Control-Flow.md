@@ -8,12 +8,20 @@
 
 ***
 
-2. [Express] Generate a public/private key pair.
+2.0 [Express] Generate a public/private key pair.
     
-    > 2a. Call `rsa.generate()`
+    > 2.0.a. Call `rsa.generate()`
 
 ***
 
-3. [Express] Add the public key to the user's Firestore document.
+3.0 [Express] Add the public key to the user's Firestore document.
+
+***
+
+3.5 [Angular] Collect a pin from the user
+
+***
+
+4.0 [Express] Call `aes256encrypt(usersPin, PrivateKey)`.
 
 ***
