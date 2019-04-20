@@ -25,3 +25,13 @@
 4.0 [Express] Call `aes256encrypt(usersPin, PrivateKey)`.
 
 ***
+
+5.0 [Express] Express makes response with encrypted private key.
+
+***
+
+6.0 [Angular] Pass completed user object to Express.
+
+   > 6.0.a. [Express] Submit completed user object to Firestore
+
+***
