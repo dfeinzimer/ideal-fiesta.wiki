@@ -1,16 +1,16 @@
-1. [Angular] Collect email & password from the user.
+1.0 [Angular] Collect email & password from the user.
     
-    > 1a. Create a Firebase Authentication object
+   > 1.0.a. Create a Firebase Authentication object
     
-    > 1b. Create a document in Firestore `users` collection
+   > 1.0.b. Create a document in Firestore `users` collection
 
-    > 1c. Mark the user as online in their document
+   > 1.0.c. Mark the user as online in their document
 
 ***
 
 2.0 [Express] Generate a public/private key pair.
     
-    > 2.0.a. Call `rsa.generate()`
+   > 2.0.a. Call `rsa.generate()`
 
 ***
 
