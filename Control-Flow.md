@@ -35,3 +35,7 @@
    > 6.0.a. [Express] Submit completed user object to Firestore
 
 ***
+
+7.0 [Angular/Express] User is marked as logged in or they are asked to login.
+
+***
