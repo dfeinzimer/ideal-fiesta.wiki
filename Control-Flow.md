@@ -1,3 +1,7 @@
+## User Sign Up
+
+***
+
 1.0 [Angular] Collect email & password from the user.
     
    > 1.0.a. Create a Firebase Authentication object
@@ -37,6 +41,10 @@
 ***
 
 7.0 [Angular/Express] User is marked as logged in or they are asked to login.
+
+***
+
+## Message Sending
 
 ***
 
