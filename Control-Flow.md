@@ -63,3 +63,23 @@
 8.2 [Express] For each recipient: `rsaEncrypt({key: rPubKey}, Buffer(EMsg={SenderKey: SenderPKey, Msg: SenderEMsg})) = EEMsg`
 
 ***
+
+8.3 [Express] Generate conversation object and store it in Firestore
+
+***
+
+8.4 [Express] Get the conversation's document id and add it to the user's document.
+
+***
+
+9.0 [Angular] Update user's conversation list history, request conversation object from Express.
+
+***
+
+## Displaying Messages
+
+***
+
+9.1 [Angular] Update user's conversation list history, request conversation object from Express.
+
+***
