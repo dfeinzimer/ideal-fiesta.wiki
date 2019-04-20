@@ -80,6 +80,23 @@
 
 ***
 
-9.1 [Angular] Update user's conversation list history, request conversation object from Express.
+9.1 [Angular] On user selects chat: prompt for pin, request the messages from Express w/ PIN, UID, ConvoID
+
+***
+
+9.2 [Express] Should be tracking last sent conversation. Send the next message in the queue. 
+
+***
+
+9.3 [Express] Run two rounds of decryption:
+
+   > 9.3.a. [Express] `aesDecrypt(aesDecrypt(UID.PrivateKey,Pin), EEMsg) = EMsg`
+
+   > 9.3.b. [Express] `rsaDecrypt(senderPKey, Msg) = Plaintext`
+
+
+***
+
+9.4 [Express] /Post [Plaintext messages]  
 
 ***
