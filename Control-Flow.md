@@ -22,7 +22,7 @@
 
 ***
 
-3.5 [Angular] Collect a pin from the user
+3.1 [Angular] Collect a pin from the user
 
 ***
 
@@ -53,5 +53,13 @@
    > 8.0.a. [Angular] Post SenderUID, SenderPKey, Title, Msg
 
    > 8.0.b. [Express] `rsa.encrypt({key: SenderPKey}, new Buffer(Msg)) = SenderEMsg`
+
+***
+
+8.1 [Express] Retrieve PubKey for every recipient
+
+***
+
+8.2 [Express] For each recipient: `rsaEncrypt({key: rPubKey}, Buffer(EMsg={SenderKey: SenderPKey, Msg: SenderEMsg})) = EEMsg`
 
 ***
