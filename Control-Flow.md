@@ -13,8 +13,10 @@
 ***
 
 2.0 [Express] Generate a public/private key pair.
+
+   > 2.0.a. `POST` to `localhost/genpair` with args = `UID`
     
-   > 2.0.a. Call `rsa.generate()`
+   > 2.0.b. Call `rsa.generate()`
 
 ***
 
