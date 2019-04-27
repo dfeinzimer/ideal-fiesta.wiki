@@ -16,13 +16,13 @@
 
 ***
 
-2.0 **DONE** [Express] Generate a public/private key pair. 
+2.0 [Express] Generate a public/private key pair. 
     
    > 2.0.a. Call `keypair.keypair()`
 
 ***
 
-3.0 **DONE** [Express] Add the public key to the user's Firestore document.
+3.0 [Express] Add the public key to the user's Firestore document.
 
 ***
 
