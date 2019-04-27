@@ -22,7 +22,7 @@
 
 ***
 
-3.0 **IN PROGRESS** [Express] Add the public key to the user's Firestore document.
+3.0 **DONE** [Express] Add the public key to the user's Firestore document.
 
 ***
 
