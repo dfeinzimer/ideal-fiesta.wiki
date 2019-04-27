@@ -10,7 +10,9 @@
 
    > 1.0.c. Mark the user as online in their document
 
-   > 1.0.d. `POST` to `localhost/genpair` with args = `UID`
+   > 1.0.d. `POST` to `localhost/genpair` with JSON object containing key: `UID`
+      
+      > Ex: `{ "UID": "OpP2dh08dzdVbtuohUbCX1WwVY93" }`
 
 ***
 
