@@ -49,7 +49,15 @@
 
 ***
 
-7.0 [Angular/Express] User is marked as logged in or they are asked to login.
+7.0 User is marked as logged in or they are asked to login.
+
+   > 7.0.a. [Angular] `POST` to `localhost/setonline` with JSON object containing key: `UID`
+      
+      > Ex: `{ "UID": "OpP2dh08dzdVbtuohUbCX1WwVY93" }`
+
+   > 7.0.b. [Express] Process request
+
+   > 7.0.c. [Angular] Receive: "OK"
 
 ***
 
