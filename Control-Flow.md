@@ -28,6 +28,11 @@
 
 3.1 [Angular] Collect a pin from the user
 
+   > 3.1.a. `POST` to `localhost/submitpin` with JSON object containing key: `PIN`
+      
+      > Ex: `{ "PIN": "01234" }`
+
+
 ***
 
 4.0 [Express] Call `aes256encrypt(usersPin, PrivateKey)`.
