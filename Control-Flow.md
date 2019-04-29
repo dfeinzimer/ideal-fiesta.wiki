@@ -101,11 +101,11 @@
 
 ***
 
-9.0 [Angular] Update user's conversation list history, request conversation object from Express.
+## Displaying Messages
 
 ***
 
-## Displaying Messages
+9.0 [Angular] Update user's conversation list history, request conversation object from Express.
 
 ***
 
