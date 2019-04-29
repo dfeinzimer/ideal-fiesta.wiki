@@ -83,11 +83,13 @@
 
 ***
 
-8.1 [Express] Retrieve PubKey for every recipient
+8.1 [Express] Retrieve ReceiverPublic for every recipient
 
 ***
 
-8.2 [Express] For each recipient: `rsaEncrypt({key: rPubKey}, Buffer(EMsg={SenderKey: SenderPKey, Msg: SenderEMsg})) = EEMsg`
+8.2 [Express] For each recipient: 
+
+   > 8.2.a. [Express] SenderEEMsg = `aes.encrypt(ReceiverPublic, SenderEMsg)
 
 ***
 
