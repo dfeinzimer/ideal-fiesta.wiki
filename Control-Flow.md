@@ -79,7 +79,7 @@
 
        `Msg`
 
-   > 8.0.b. [Express] SenderEMsg = `rsa.encrypt({key: SenderPKey}, new Buffer(Msg))
+   > 8.0.b. [Express] SenderEMsg = `aes.encrypt(SenderPrivate, 'YY/MM/DD/HH/MM/SS'+Msg)
 
 ***
 
