@@ -61,15 +61,25 @@
 
 ***
 
-## Message Sending
+## Starting A New Conversation ~Message Sending~
 
 ***
 
 8.0 [Angular/Express] On send button clicked:
 
-   > 8.0.a. [Angular] Post SenderUID, SenderPKey, Title, Msg
+   > 8.0.a. [Angular] `POST` to `localhost/newconvo` with JSON object containing keys: 
 
-   > 8.0.b. [Express] `rsa.encrypt({key: SenderPKey}, new Buffer(Msg)) = SenderEMsg`
+       `SenderUID`,
+
+       `[ReceiverUID]`,
+
+       `SenderPrivate`,
+
+       `Title`,
+
+       `Msg`
+
+   > 8.0.b. [Express] SenderEMsg = `rsa.encrypt({key: SenderPKey}, new Buffer(Msg))
 
 ***
 
