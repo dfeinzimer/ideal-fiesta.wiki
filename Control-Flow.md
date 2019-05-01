@@ -79,7 +79,7 @@
 
        `Msg`
 
-   > 8.0.b. [Express] SenderEMsg = `aes.encrypt(SenderPrivate, 'YY/MM/DD/HH/MM/SS'+Msg)
+   > 8.0.b. [Express] SenderEMsg = `aes.encrypt(SenderPrivate, Date.now()+Msg)
 
 ***
 
