@@ -107,6 +107,12 @@
 
 9.0 [Angular] Update user's conversation list history, request conversation object from Express.
 
+   > 9.0.a. `POST` to `localhost/getconvos` with JSON object containing key: `UID`
+      
+      > Ex: `{ "UID": "OpP2dh08dzdVbtuohUbCX1WwVY93" }`
+
+
+
 ***
 
 9.1 [Angular] On user selects chat: prompt for pin, request the messages from Express w/ PIN, UID, ConvoID
