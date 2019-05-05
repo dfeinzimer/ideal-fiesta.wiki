@@ -117,6 +117,10 @@
 
 9.1 [Angular] On user selects chat: prompt for pin, request the messages from Express w/ PIN, UID, ConvoID
 
+   > 9.1.a. `POST` to `localhost/getmsg` with JSON object containing key: `message_id`, and a few more fields to be defined soon.
+      
+      > Ex: `{ "message_id": "0ZAgz9jtOEyb3bvmVbrt" }`
+
 ***
 
 9.2 [Express] Should be tracking last sent conversation. Send the next message in the queue. 
